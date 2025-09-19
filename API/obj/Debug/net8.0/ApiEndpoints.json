@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "API.Controllers.ExchangeController",
+    "Method": "Post",
+    "RelativePath": "api/Exchange",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "exchange",
+        "Type": "API.DTOs.ExchangeDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

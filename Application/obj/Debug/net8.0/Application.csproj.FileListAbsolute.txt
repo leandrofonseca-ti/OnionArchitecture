@@ -1,0 +1,16 @@
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\bin\Debug\net8.0\Application.deps.json
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\bin\Debug\net8.0\Application.dll
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\bin\Debug\net8.0\Application.pdb
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\bin\Debug\net8.0\Domain.dll
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\bin\Debug\net8.0\Domain.pdb
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.csproj.AssemblyReference.cache
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.AssemblyInfoInputs.cache
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.AssemblyInfo.cs
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.csproj.CoreCompileInputs.cache
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.sourcelink.json
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Applicat.44B5EDA2.Up2Date
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.dll
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\refint\Application.dll
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\Application.pdb
+C:\Projetos\GitHub\leandrofonseca-ti\OnionArchitectureSample\Application\obj\Debug\net8.0\ref\Application.dll

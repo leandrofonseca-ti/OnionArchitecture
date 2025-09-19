@@ -1,0 +1,6 @@
+@OnionArchAPI_HostAddress = http://localhost:5156
+
+GET {{OnionArchAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
